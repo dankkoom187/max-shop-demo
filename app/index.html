@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Телефон и данные заявки не должны утекать в Referer внешних ресурсов. -->
+    <meta name="referrer" content="no-referrer" />
+    <!--
+      Базовая CSP для React/Vite и blob-превью фото заявок. В обычной
+      production-сборке inline-скриптов нет, поэтому script-src 'self'.
+      frame-ancestors в meta не работает: X-Frame-Options/frame-ancestors
+      задаются заголовками на хостинге, см. README.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'"
+    />
+    <meta name="color-scheme" content="light" />
+
+    <meta name="theme-color" content="#EFF4F5" />
+    <link rel="icon" href="/max-shop-demo/app/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/max-shop-demo/app/fonts/fira-sans-cyrillic-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/max-shop-demo/app/fonts/fira-sans-cyrillic-600-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <meta
+      name="description"
+      content="Интерактивный демонстрационный прототип бота Полины для заявок на выкуп из США. Данные не отправляются на сервер."
+    />
+    <title>Демо бота: выкуп из США</title>
+    <script type="module" crossorigin src="/max-shop-demo/app/assets/index-dL_dat9A.js"></script>
+    <link rel="stylesheet" crossorigin href="/max-shop-demo/app/assets/index-BxsdFsTe.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
