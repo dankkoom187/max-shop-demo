@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#154687" />
+    <meta
+      name="description"
+      content="Интерактивный прототип бота Полины и скриншоты демонстрационной админки заявок на выкуп из США."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Выкуп из США: демо" />
+    <meta
+      property="og:description"
+      content="Попробуйте сценарий заявки в боте и посмотрите, как устроена демонстрационная админка."
+    />
+    <meta
+      property="og:url"
+      content="https://dankkoom187.github.io/max-shop-demo/"
+    />
+    <meta
+      property="og:image"
+      content="https://dankkoom187.github.io/max-shop-demo/shots/workbench-1440.png"
+    />
+    <meta property="og:image:alt" content="Демонстрационный рабочий стол админки" />
+    <link rel="canonical" href="https://dankkoom187.github.io/max-shop-demo/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Выкуп из США: демо</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./">
+        <span class="brand__mark" aria-hidden="true">В</span>
+        <span>Выкуп из США</span>
+      </a>
+      <span class="site-header__label">Демонстрационный проект</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <p class="eyebrow">Бот Полины, интерактивный прототип</p>
+          <h1 id="hero-title">Выкуп из США: демо</h1>
+          <p class="hero__lead">
+            Пройдите сценарий заявки в боте: правила, фото, размер, город,
+            имя, телефон, проверка и подтверждение. Затем посмотрите скриншоты
+            админки, в которой владелец работает с заказами и партиями.
+          </p>
+          <a class="button" href="app/">Открыть бота</a>
+          <p class="hero__note">
+            Сообщения не отправляются. Введённые данные и выбранное фото остаются
+            только в браузере и исчезают после перезагрузки.
+          </p>
+        </div>
+        <div class="hero__preview" aria-hidden="true">
+          <div class="mini-chat">
+            <div class="mini-chat__head">
+              <span class="mini-chat__avatar">П</span>
+              <span>
+                <strong>Выкуп из США</strong>
+                <small>Бот Полины, прототип</small>
+              </span>
+            </div>
+            <div class="mini-chat__body">
+              <p>Это бот Полины. Помогу собрать заявку на выкуп одежды и обуви из США.</p>
+              <span class="mini-chat__reply">Оформить заявку</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="notice" aria-label="О публичной витрине">
+        <h2>Здесь только витрина</h2>
+        <p>
+          Рабочая админка требует сервер и вход через MAX; здесь только витрина.
+          Скриншоты ниже сделаны на демонстрационных данных. Имена помечены как
+          демо, телефоны начинаются с +7 000, реальные заказы не показываются.
+        </p>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <p class="eyebrow">Демонстрационная админка</p>
+          <h2 id="gallery-title">Заказы, декларации и партии</h2>
+          <p>
+            Нажмите на скриншот, чтобы открыть его в полном размере. Рабочий стол
+            показан на мобильном и широком экранах.
+          </p>
+        </div>
+
+        <div class="shots">
+          <figure class="shot">
+            <a href="shots/workbench-390.png" target="_blank" rel="noopener noreferrer">
+              <img
+                src="shots/workbench-390.png"
+                alt="Мобильный рабочий стол: заявки ждут действий, задачи по оплате и адресам, партии и последние фото."
+                width="390"
+                height="1632"
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              <strong>Рабочий стол, 390 px</strong>
+              <span>Главные действия владельца и состояние заявок.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="shots/workbench-1440.png" target="_blank" rel="noopener noreferrer">
+              <img
+                src="shots/workbench-1440.png"
+                alt="Рабочий стол на широком экране: список заявок, задачи на 29 ноября, партии и последние фото."
+                width="1440"
+                height="900"
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              <strong>Рабочий стол, 1440 px</strong>
+              <span>Сводка дня и заявки, которым нужно действие.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="shots/declarations-1440.png" target="_blank" rel="noopener noreferrer">
+              <img
+                src="shots/declarations-1440.png"
+                alt="Декларации: три демонстрационные заявки с ФИО, телефоном +7 000, адресом, вещами и статусами."
+                width="1440"
+                height="900"
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              <strong>Декларации, 1440 px</strong>
+              <span>Проверка составов и отметка декларации по заказу.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="shots/order-390.png" target="_blank" rel="noopener noreferrer">
+              <img
+                src="shots/order-390.png"
+                alt="Карточка демонстрационной заявки MS-000009: состав вещей, оплата, адрес и история."
+                width="390"
+                height="2099"
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              <strong>Карточка заявки, 390 px</strong>
+              <span>Вещи, оплата, адрес получателя и история действий.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="shots/batches-390.png" target="_blank" rel="noopener noreferrer">
+              <img
+                src="shots/batches-390.png"
+                alt="Партии выкупа: шесть демонстрационных партий с брендами и этапами обработки."
+                width="390"
+                height="2623"
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              <strong>Партии, 390 px</strong>
+              <span>Этапы от сбора до отправки по каждому бренду.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot">
+            <a href="shots/bot-preview-390.png" target="_blank" rel="noopener noreferrer">
+              <img
+                src="shots/bot-preview-390.png"
+                alt="Стартовый экран прототипа бота Полины с кнопками правил, заявки и связи."
+                width="390"
+                height="900"
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              <strong>Прототип бота, 390 px</strong>
+              <span>Приветствие и два основных действия.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Публичная витрина прототипа. Рабочая админка и API сюда не опубликованы.</p>
+      <a href="app/">Открыть интерактивного бота</a>
+    </footer>
+  </body>
+</html>
