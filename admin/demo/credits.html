@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="Атрибуция фотографий, использованных в mock-админке демо" />
+    <title>Фотографии для mock-демо</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #19313b;
+        --muted: #526a74;
+        --line: #d7e2e6;
+        --bg: #f7f9f9;
+        --accent: #17607a;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 32px 20px 64px;
+        background: var(--bg);
+        color: var(--ink);
+        font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      .wrap { max-width: 980px; margin: 0 auto; }
+      h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.2; margin: 0 0 12px; }
+      p.lead { margin: 0 0 24px; max-width: 70ch; color: var(--muted); }
+      .table-scroll { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+      table { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 15px; }
+      th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      th { background: #eef4f5; font-weight: 600; white-space: nowrap; }
+      tr:last-child td { border-bottom: 0; }
+      code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: 14px; }
+      a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+      a:hover { color: #0e4256; }
+      a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+      .note { margin-top: 24px; max-width: 80ch; color: var(--muted); }
+      .note li + li { margin-top: 8px; }
+      @media (max-width: 760px) {
+        .table-scroll { overflow: visible; }
+        table, tbody, tr, td { display: block; width: 100%; min-width: 0; }
+        thead { display: none; }
+        tr { padding: 12px 14px; border-bottom: 1px solid var(--line); }
+        tr:last-child { border-bottom: 0; }
+        td {
+          display: grid;
+          grid-template-columns: 88px 1fr;
+          gap: 10px;
+          padding: 6px 0;
+          border: 0;
+        }
+        td::before { color: var(--muted); font-weight: 600; }
+        td:nth-child(1)::before { content: "Файл"; }
+        td:nth-child(2)::before { content: "Товар"; }
+        td:nth-child(3)::before { content: "Автор"; }
+        td:nth-child(4)::before { content: "Лицензия"; }
+        td:nth-child(5)::before { content: "Источник"; }
+      }
+      @media (max-width: 600px) {
+        body { padding: 24px 14px 48px; }
+        td { grid-template-columns: 76px 1fr; gap: 8px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Фотографии для mock-демо</h1>
+      <p class="lead">
+        Восемь локальных изображений используются только в демонстрационной админке.
+        Источник: Wikimedia Commons. Файлы переработаны локально: вписаны в 4:3 на светлый фон,
+        перекодированы в JPEG, метаданные EXIF и GPS удалены. Ссылки ведут на страницу файла
+        и на текст лицензии.
+      </p>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Файл</th>
+              <th scope="col">Товар</th>
+              <th scope="col">Автор</th>
+              <th scope="col">Лицензия</th>
+              <th scope="col">Источник</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>hoodie.jpg</code></td>
+              <td>Худи</td>
+              <td>Premeditated</td>
+              <td><a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Holzweiler_hanger_hoodie.jpg">Страница файла</a></td>
+            </tr>
+            <tr>
+              <td><code>jeans.jpg</code></td>
+              <td>Джинсы</td>
+              <td>THOR</td>
+              <td><a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Jeans_BW_2_(3213391837).jpg">Страница файла</a></td>
+            </tr>
+            <tr>
+              <td><code>jacket.jpg</code></td>
+              <td>Куртка</td>
+              <td>Ірина Бучнєва</td>
+              <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Suede_jacket_on_a_chair.jpg">Страница файла</a></td>
+            </tr>
+            <tr>
+              <td><code>sneakers.jpg</code></td>
+              <td>Кроссовки</td>
+              <td>Adidas (по метаданным Commons), кредит: API data / Catalogue record / Photo</td>
+              <td><a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Shoes,_leather_tennis_(pair)_(AM_2017.30.1-15).jpg">Страница файла</a></td>
+            </tr>
+            <tr>
+              <td><code>handbag.jpg</code></td>
+              <td>Сумка</td>
+              <td>Stany Dederen (фото), MoMu Antwerp</td>
+              <td><a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Handbag_(ST510)_-_Costume_Accessory-Handbag_-_MoMu_Antwerp.jpg">Страница файла</a></td>
+            </tr>
+            <tr>
+              <td><code>wristwatch.jpg</code></td>
+              <td>Наручные часы</td>
+              <td>Anton Ehrola</td>
+              <td><a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Wristwatch_Prologue.jpg">Страница файла</a></td>
+            </tr>
+            <tr>
+              <td><code>sunglasses.jpg</code></td>
+              <td>Солнцезащитные очки</td>
+              <td>ShyAndroid</td>
+              <td><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Heart_sunglasses,_front_view.jpg">Страница файла</a></td>
+            </tr>
+            <tr>
+              <td><code>wallet.jpg</code></td>
+              <td>Кошелёк</td>
+              <td>Pixloom</td>
+              <td><a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:A_men%27s_wallet.jpg">Страница файла</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="note">
+        <li>CC0 (jacket, sunglasses): атрибуция не требуется, указана для полноты учёта.</li>
+        <li>
+          CC BY 2.0 и 4.0 (jeans, sneakers), CC BY-SA 4.0 (hoodie, handbag, wristwatch, wallet):
+          при использовании вне демо обязательны автор, ссылка на источник и лицензия.
+          CC BY-SA требует распространения производных на тех же условиях.
+        </li>
+        <li>
+          На изображениях нет лиц и крупных водяных знаков. Детали товаров, например надписи
+          на часах и кошельке, не являются добавленными водяными знаками.
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>
